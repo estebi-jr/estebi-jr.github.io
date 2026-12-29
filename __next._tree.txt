@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/12h7dkj5w9a0d.css","style"]
+:HL["/_next/static/chunks/0dn2tylwinbqy.css","style"]
 :HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/logo.svg","image"]
 :HL["/icons/ojala.webp","image"]
@@ -7,4 +7,4 @@
 :HL["/icons/musa.webp","image"]
 :HL["/icons/dear-of-heights.webp","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"I8yX0EPYUa0QFFii2JeMw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"W7dGX395qFQwZ1o4ln0fc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
